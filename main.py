@@ -1,4 +1,4 @@
-#!/usr/bin/env python3
+
 from strategies.triangular_arbitrage import triangular_arbitrage
 
 if __name__ == "__main__":
